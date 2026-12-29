@@ -1,0 +1,38 @@
+{
+  "name": "citewell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Answers questions about a set of documents and shows the exact sentence each claim came from.",
+  "license": "MIT",
+  "author": "Abhishek Tripathi (https://github.com/tripathiabhishek01n)",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "eval": "node eval/run.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@fontsource-variable/literata": "^6.0.2",
+    "@fontsource-variable/noto-serif-devanagari": "^6.0.0",
+    "@fontsource-variable/schibsted-grotesk": "^6.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

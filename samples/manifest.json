@@ -1,0 +1,8 @@
+[
+  { "id": "leave", "name": "Leave policy", "file": "leave.md" },
+  { "id": "expenses", "name": "Expenses", "file": "expenses.md" },
+  { "id": "security", "name": "Security", "file": "security.md" },
+  { "id": "on-call", "name": "On-call", "file": "on-call.md" },
+  { "id": "working-remotely", "name": "Working remotely", "file": "working-remotely.txt" },
+  { "id": "naye-saathi", "name": "नए साथियों के लिए", "file": "naye-saathi.md" }
+]
